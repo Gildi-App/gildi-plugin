@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gildi": {
+      "type": "http",
+      "url": "https://gildi.gg/mcp"
+    }
+  }
+}
