@@ -7,13 +7,12 @@ Gildi is a free Discord bot. This plugin connects Claude to Gildi's hosted MCP s
 - Gildi added to your Discord server.
 - The **Manage Server** permission in that server.
 
-## Install and sign in
+## Sign in
 
-1. Install the plugin from the Claude plugin directory, or run `/plugin install gildi` in Claude Code.
-2. In Claude Code, run `/mcp` and choose **gildi**. In other Claude apps, choose **Connect** on Gildi.
-3. Log in with Discord when the Gildi page opens, tick the servers Claude may see, and click **Allow**.
+1. Choose **Connect** on Gildi in Claude.
+2. Log in with Discord when the Gildi page opens, tick the servers Claude may see, and click **Allow**.
 
-There is no bot token or API key to copy. The server is `https://gildi.gg/mcp`.
+There is nothing to copy or paste. The [setup guide](https://gildi.gg/docs/mcp-server) has the steps for each Claude app.
 
 ## Example requests
 
@@ -27,7 +26,7 @@ Claude gives you a link to the draft. Open it to see each change the way Discord
 
 ## What it can see and do
 
-It can see your server's name and plan, its channels and roles, and every Gildi feature with its settings, including your custom flows. It does not see your member list, moderation cases or tokens. The [privacy policy](https://gildi.gg/privacy) has the full list of what is read.
+It can see your server's name and plan, its channels and roles, and every Gildi feature with its settings, including your custom flows. It does not see your member list, your moderation cases or your bot's login details. The [privacy policy](https://gildi.gg/privacy) has the full list of what is read.
 
 It can draft new roles, categories and channels, feature settings, and new or changed flows. It can't apply anything itself, and it can't edit, rename or delete the channels and roles you already have. A role it drafts never gets Administrator, Manage Server, Manage Roles or Manage Channels.
 

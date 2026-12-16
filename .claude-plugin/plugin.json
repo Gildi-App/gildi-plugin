@@ -1,7 +1,7 @@
 {
   "name": "gildi",
   "displayName": "Gildi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Claude to Gildi, a free Discord bot. Read your server's setup and save drafts of roles, channels, settings and flows for you to review and apply in Gildi's dashboard.",
   "author": {
     "name": "Kyzo Studios",
