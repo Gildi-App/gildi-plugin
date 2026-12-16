@@ -11,7 +11,7 @@
   "repository": "https://github.com/Kyzegs/gildi-plugin",
   "license": "MIT",
   "keywords": ["discord", "gildi", "discord-bot", "server-setup", "community", "mcp"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://gildi.gg/docs/mcp-server",
   "privacyPolicyUrl": "https://gildi.gg/privacy",
   "termsOfServiceUrl": "https://gildi.gg/terms",
