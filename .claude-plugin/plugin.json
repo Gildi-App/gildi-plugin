@@ -8,7 +8,7 @@
     "url": "https://kyzostudios.com"
   },
   "homepage": "https://gildi.gg/features/ai-server-setup",
-  "repository": "https://github.com/Kyzegs/gildi-plugin",
+  "repository": "https://github.com/Gildi-App/gildi-plugin",
   "license": "MIT",
   "keywords": ["discord", "gildi", "discord-bot", "server-setup", "community", "mcp"],
   "icon": "./.claude-plugin/icon.png",
