@@ -14,7 +14,7 @@ Gildi is a free Discord bot. This plugin connects your AI assistant to Gildi's h
 1. Choose **Connect** on Gildi in Claude.
 2. Log in with Discord when the Gildi page opens, tick the servers Claude may see, and click **Allow**.
 
-### Cursor (now Grok Build)
+### Cursor
 
 1. Add this to `~/.cursor/mcp.json`, then restart the app:
 
@@ -45,6 +45,8 @@ Your assistant gives you a link to the draft. Open it to see each change the way
 ## What it can see and do
 
 It can see your server's name and plan, its channels and roles, and every Gildi feature with its settings, including your custom flows. It does not see your member list, your moderation cases or your bot's login details. The [privacy policy](https://gildi.gg/privacy) has the full list of what is read.
+
+It can read messages in your channels only if you switch that on for it. It's off by default. When it reads, it sees who wrote each message, by name and Discord ID.
 
 It can draft new roles, categories and channels, feature settings, and new or changed flows. It can't apply anything itself, and it can't edit, rename or delete the channels and roles you already have. A role it drafts never gets Administrator, Manage Server, Manage Roles or Manage Channels.
 
