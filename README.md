@@ -1,6 +1,6 @@
-# Gildi for Claude
+# Gildi for Claude, Cursor and Gemini CLI
 
-Gildi is a free Discord bot. This plugin connects Claude to Gildi's hosted MCP server, so you can ask Claude to set up your Discord server. Claude reads how your server is set up and saves a **draft** of the changes. Nothing changes until you open the draft in Gildi's dashboard and click **Apply**.
+Gildi is a free Discord bot. This plugin connects your AI assistant to Gildi's hosted MCP server, so you can ask it to set up your Discord server. The assistant reads how your server is set up and saves a **draft** of the changes. Nothing changes until you open the draft in Gildi's dashboard and click **Apply**.
 
 ## What you need
 
@@ -9,10 +9,28 @@ Gildi is a free Discord bot. This plugin connects Claude to Gildi's hosted MCP s
 
 ## Sign in
 
+### Claude
+
 1. Choose **Connect** on Gildi in Claude.
 2. Log in with Discord when the Gildi page opens, tick the servers Claude may see, and click **Allow**.
 
-There is nothing to copy or paste. The [setup guide](https://gildi.gg/docs/mcp-server) has the steps for each Claude app.
+### Cursor (now Grok Build)
+
+1. Add this to `~/.cursor/mcp.json`, then restart the app:
+
+   ```json
+   { "mcpServers": { "gildi": { "url": "https://gildi.gg/mcp" } } }
+   ```
+
+2. Log in with Discord when the Gildi page opens, tick your servers and click **Allow**.
+
+### Gemini CLI
+
+1. Run `gemini extensions install https://github.com/Gildi-App/gildi-plugin`.
+2. Start Gemini CLI and run `/mcp auth gildi`.
+3. Log in with Discord when the Gildi page opens, tick your servers and click **Allow**.
+
+The [setup guide](https://gildi.gg/docs/mcp-server) has the steps for other apps.
 
 ## Example requests
 
@@ -22,7 +40,7 @@ There is nothing to copy or paste. The [setup guide](https://gildi.gg/docs/mcp-s
 - "Welcome new members in #welcome and give them the Member role."
 - "Which Gildi features are switched on in my server?"
 
-Claude gives you a link to the draft. Open it to see each change the way Discord will show it, then click **Apply**.
+Your assistant gives you a link to the draft. Open it to see each change the way Discord will show it, then click **Apply**.
 
 ## What it can see and do
 

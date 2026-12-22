@@ -1,0 +1,12 @@
+{
+  "name": "gildi",
+  "version": "1.0.1",
+  "description": "Set up your Discord server from your editor with Gildi, a free Discord bot. Read your server's setup and save drafts of roles, channels, settings and flows for you to review and apply in Gildi's dashboard.",
+  "author": { "name": "Kyzo Studios" },
+  "homepage": "https://gildi.gg/features/ai-server-setup",
+  "repository": "https://github.com/Gildi-App/gildi-plugin",
+  "license": "MIT",
+  "keywords": ["discord", "gildi", "discord-bot", "server-setup", "community", "mcp"],
+  "logo": ".claude-plugin/icon.png",
+  "mcpServers": "./.mcp.json"
+}
