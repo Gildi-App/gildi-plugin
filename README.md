@@ -38,17 +38,29 @@ The [setup guide](https://gildi.gg/docs/mcp-server) has the steps for other apps
 - "Add a reward at level 10 that gives the Regular role."
 - "Make a private staff category that only Mods can see."
 - "Welcome new members in #welcome and give them the Member role."
+- "Rename my categories to match, and move the old event channels to Archive."
+- "Block scam links with Discord's AutoMod and alert the mods in #mod-log."
+- "Start a giveaway for Nitro in #events on Friday at 18:00."
+- "Why did my welcome flow stop working?"
 - "Which Gildi features are switched on in my server?"
 
 Your assistant gives you a link to the draft. Open it to see each change the way Discord will show it, then click **Apply**.
 
 ## What it can see and do
 
-It can see your server's name and plan, its channels and roles, and every Gildi feature with its settings, including your custom flows. It does not see your member list, your moderation cases or your bot's login details. The [privacy policy](https://gildi.gg/privacy) has the full list of what is read.
+It can see your server's name and plan, its channels and roles, and every Gildi feature with its settings, including your custom flows, saved messages, shop, trivia questions, giveaways and Discord's AutoMod rules. It also sees problems in your setup and why a flow failed, but not who it ran for. It does not see your member list, your moderation cases or your bot's login details. The [privacy policy](https://gildi.gg/privacy) has the full list of what is read.
 
 It can read messages in your channels only if you switch that on for it. It's off by default. When it reads, it sees who wrote each message, by name and Discord ID.
 
-It can draft new roles, categories and channels, feature settings, and new or changed flows. It can't apply anything itself, and it can't edit, rename or delete the channels and roles you already have. A role it drafts never gets Administrator, Manage Server, Manage Roles or Manage Channels.
+It can draft:
+
+- New roles, categories and channels, also private or read-only ones
+- New names, topics and slowmodes for the channels you have, their order, and moves to another category
+- New names and colours for the roles you have
+- Feature settings, Discord's AutoMod rules, and new or changed flows and saved messages
+- Shop items, trivia questions and giveaways
+
+It can't apply anything itself. It can't delete the channels and roles you already have, or change their permissions. A role it drafts never gets Administrator, Manage Server, Manage Roles or Manage Channels.
 
 ## Plans
 
