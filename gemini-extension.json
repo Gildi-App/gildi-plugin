@@ -1,0 +1,11 @@
+{
+  "name": "gildi",
+  "version": "1.0.1",
+  "description": "Set up your Discord server with Gildi, a free Discord bot. Read your server's setup and save drafts of roles, channels, settings and flows for you to review and apply in Gildi's dashboard.",
+  "mcpServers": {
+    "gildi": {
+      "type": "http",
+      "url": "https://gildi.gg/mcp"
+    }
+  }
+}
